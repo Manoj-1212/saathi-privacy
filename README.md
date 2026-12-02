@@ -1,2 +1,3 @@
-# saathi-privacy
-Public privacy policy for Saathi Play listing
+﻿# Saathi Privacy Policy
+
+https://manoj-1212.github.io/saathi-privacy/
